@@ -1,0 +1,7 @@
+name,vehicleType,latitude,longitude,isAvailable,status
+Rahul Kumar,car,28.6139,77.2090,true,availble
+Amit Sharma,bike,19.0760,72.8777,true,availble
+Priya Reddy,auto,17.3850,78.4867,true,availble
+Suresh Rao,car,12.9716,77.5946,false,on_ride
+Neha Singh,bike,22.5726,88.3639,true,availble
+Karan Patel,car,23.0225,72.5714,false,ongoing
